@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; background: #20262b; }
+  #board { position: relative; width: 2400px; height: 1560px; overflow: hidden;
+    background: #20262b radial-gradient(circle at 50% 40%, #29313a 0%, #20262b 70%); }
+  svg { position: absolute; left: 0; top: 0; }
+  #pins { z-index: 2; pointer-events: none; }
+  .n { position: absolute; width: 330px; background: #fbfbf8; color: #1d1d1d;
+    font: 15px/1.45 Consolas, "Lucida Console", monospace; border: 1px solid #9aa2a8;
+    box-shadow: 0 6px 18px rgba(0,0,0,.45); }
+  .n b { display: block; background: #e6e9ec; border-bottom: 1px solid #b9c0c6; padding: 5px 10px;
+    font: 13px "Segoe UI", sans-serif; color: #333; font-weight: normal; }
+  .n p { margin: 0; padding: 10px 12px 12px; white-space: pre-wrap; }
+  .n.big { width: 380px; }
+  .n.dim { background: #e9ebe7; }
+  .n.unknown p { color: #555; }
+  .t { position: absolute; color: #cfd6dc; font: 44px Consolas, monospace; letter-spacing: 1px; }
+  .s { position: absolute; color: #8b96a0; font: 15px Consolas, monospace; }
+</style>
+</head>
+<body>
+<div id="board">
+<svg id="lines" width="2400" height="1560"></svg>
+<svg id="pins" width="2400" height="1560"></svg>
+<div class="t" style="left:60px;top:44px">glass harbour - what we know</div>
+<div class="s" style="left:62px;top:104px">everything found so far. nothing that hasnt been solved yet</div>
+
+<div class="n" id="v1" style="left:60px;top:170px"><b>my happy place - Notepad</b><p>video 1. unlisted
+youtu.be/ppCPZUtm49I
+
+desc:
+"what place makes you happy?
+he responded ' the glass harbour '
+i haven't talked to him since"
+
+who is he??</p></div>
+
+<div class="n" id="b64" style="left:60px;top:560px"><b>weird text - Notepad</b><p>at the bottom of the my happy place desc theres a ton of empty lines then
+
+aHR0cHM6Ly93d3cueW91dHViZS5jb20v...
+
+its base64
+decodes to a youtube link -> grandeur</p></div>
+
+<div class="n" id="houses" style="left:60px;top:880px"><b>houses - Notepad</b><p>the town in my happy place has eleven houses (i think)
+
+and the playground. he typed
+"pirate ship["
+the [ is right next to p. typo?</p></div>
+
+<div class="n" id="v2" style="left:520px;top:170px"><b>grandeur - Notepad</b><p>video 2. unlisted
+youtu.be/qsPDJsItjKE
+found dec 3
+
+hes on a huge staircase and falls off the top. all the way down
+
+the desc is just a link -> video 3</p></div>
+
+<div class="n" id="v3" style="left:980px;top:170px"><b>a dox - Notepad</b><p>video 3. unlisted
+youtu.be/6PpaMcY1Kog
+
+wakes up in a long dark tunnel. walks for like 4 min (just stands still for a while??)
+
+then hes in a bedroom
+a normal room. looks lived in</p></div>
+
+<div class="n" id="morse" style="left:980px;top:560px"><b>dresser - Notepad</b><p>morse code on the side of the dresser in the bedroom
+
+translates to a link
+mrpoggy573.github.io/lock</p></div>
+
+<div class="n big" id="lock" style="left:1460px;top:430px"><b>lock - Notepad</b><p>mrpoggy573.github.io/lock
+
+just a lock and a red box. type a code, press enter
+
+inspect doesnt work. the code is checked on a server ("backend")
+so you cant cheat it
+
+wrong code = it shakes
+
+dec: "there is no video 4 yet" -> now there is</p></div>
+
+<div class="n" id="v4" style="left:1960px;top:170px"><b>twelve - Notepad</b><p>video 4
+dec said "twelve." on dec 13
+
+not found yet
+its behind the lock
+
+"genuinely kind of creepy"</p></div>
+
+<div class="n" id="badapple" style="left:520px;top:720px"><b>Bad Apple but in parts - Notepad</b><p>unlisted. dec said check a description
+youtu.be/3an78Rcc9zU
+
+"ye its just parts" (NOT part of the puzzle, dec said)
+
+"his hand slipped once before.
+he was happy then. there was a ship."
+
+then a line ---- and a 19 line note</p></div>
+
+<div class="n big dim" id="note" style="left:980px;top:860px"><b>the note (19 lines) - Notepad</b><p>i still remember the walk there
+you said there would be lights
+nobody left one on
+so i counted doors instead
+eleven of them, all shut
+the handle was still warm
+and i didn't knock
+inside was my own bed
+made, like i'd never slept in it
+the sheets were stiff with frost
+i thought i heard you downstairs
+but there is no downstairs
+from the window it all looked small
+the town, the stairs, the water
+and for once nothing moved
+with my breath i wrote your name
+when i turned back it was gone
+it's so quiet here now
+not even the clock</p></div>
+
+<div class="n" id="mash" style="left:1460px;top:900px"><b>keymash - Notepad</b><p>#(*$&*#&amp;W$eYWERWI$#
+
+dec typed this in chat by accident. it meant nothing
+now it "matters alot"
+
+19 characters
+the note has 19 lines</p></div>
+
+<div class="n" id="hints" style="left:1960px;top:820px"><b>dec's hints - Notepad</b><p>- "it's the bridge. use something to get something and use that recieved something to get video 4"
+- "all you need is the bad apple description and #(*$&*#&amp;W$eYWERWI$#"
+- "it isn't a word. count it."
+- "letters have numbers above them"
+- "# is 3"
+- no website can do it for you
+- 2 is @  1 is !  4 is $</p></div>
+
+<div class="n dim" id="theories" style="left:520px;top:1190px"><b>theories (not confirmed) - Notepad</b><p>- eleven doors in the note = eleven houses?
+- clocks / time. 11:16 to 1:00 am?
+- the note ends with "not even the clock"
+- zero light. "nobody left one on"
+- the note sounds like video 3. tunnel then bedroom?</p></div>
+</div>
+
+<script>
+  const links = [
+    ["v1","b64"],["b64","v2"],["v1","houses"],["v2","v3"],["v3","morse"],["morse","lock"],["lock","v4"],
+    ["badapple","note"],["note","mash"],["mash","lock"],["hints","mash"],["houses","theories"],["note","theories"],["badapple","houses"]
+  ];
+  const svg = document.getElementById("lines");
+  const mid = id => { const e = document.getElementById(id); return [e.offsetLeft + e.offsetWidth/2, e.offsetTop + e.offsetHeight/2]; };
+  for (const [a, b] of links) {
+    const [x1, y1] = mid(a), [x2, y2] = mid(b);
+    const l = document.createElementNS("http://www.w3.org/2000/svg", "line");
+    Object.entries({x1, y1, x2, y2, stroke: "#c43b35", "stroke-width": 3, "stroke-linecap": "round"}).forEach(([k, v]) => l.setAttribute(k, v));
+    svg.appendChild(l);
+
+  }
+  for (const n of document.querySelectorAll(".n")) {
+    const pin = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+    const [x] = mid(n.id);
+    Object.entries({cx: x, cy: n.offsetTop - 2, r: 7, fill: "#c43b35", stroke: "#6e1d1a", "stroke-width": 2}).forEach(([k, v]) => pin.setAttribute(k, v));
+    document.getElementById("pins").appendChild(pin);
+  }
+  document.body.dataset.ready = "1";
+</script>
+</body>
+</html>
